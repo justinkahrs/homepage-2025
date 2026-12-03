@@ -31,20 +31,21 @@ export default function HouseholdCalendarPrivacyPage() {
             calendar names and identifiers so you can choose which calendars
             appear. For selected calendars it reads event titles, start and end
             times, all-day dates, and occurrence information to keep the display
-            up to date. It reads attendee display names, email addresses, and
-            RSVP statuses to show who was invited and to filter out events you
-            declined.
+            up to date. It reads event descriptions, locations, and attendee
+            display names, email addresses, and RSVP statuses for the event
+            popup and to filter out events you declined.
           </p>
         </section>
         <section className="space-y-2">
           <h2 className="text-xl font-semibold">Use, storage, and sharing</h2>
           <p>
             The app uses this information to show and refresh selected events on
-            the private household display. The event popup shows attendees
-            using their display name or, when Google provides no name, their
-            email address. Private, confidential, and busy-only events show
-            Busy and hide attendees. The app does not edit Google calendars or
-            request event descriptions, meeting links, or attachments.
+            the private household display. The event popup shows the location,
+            description, and attendees, when available. Attendees appear by
+            display name or, when Google provides no name, their email
+            address. Private, confidential, and busy-only events show Busy
+            and hide these details. The app does not edit Google calendars or
+            request dedicated meeting-link or attachment fields.
           </p>
           <p>
             Calendar snapshots are stored on the household server. The Google
